@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_price,billing_cycle
+P01,Basic,99,Monthly
+P02,Standard,199,Monthly
+P03,Premium,349,Monthly
+P04,Enterprise,599,Monthly

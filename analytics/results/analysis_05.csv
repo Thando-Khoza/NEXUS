@@ -1,0 +1,4 @@
+payment_status,payment_count,percentage
+Failed,3023,10.57
+Paid,25007,87.4
+Pending,581,2.03
