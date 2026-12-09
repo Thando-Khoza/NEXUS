@@ -10,7 +10,7 @@ NEXUS transforms raw subscription-business data into a structured analytical env
 
 ---
 
-## 01. Executive Dashboard
+##  Executive Dashboard
 
 The executive dashboard brings the main business indicators into one reporting environment, allowing users to examine revenue performance, subscription plans, geographic contribution and payment outcomes.
 
@@ -28,7 +28,7 @@ The executive dashboard brings the main business indicators into one reporting e
 
 ---
 
-## 02. Business Problem
+##  Business Problem
 
 Subscription businesses generate data across customers, subscriptions, plans and payment transactions. Without a consistent analytical process, it becomes difficult to:
 
@@ -41,7 +41,7 @@ Subscription businesses generate data across customers, subscriptions, plans and
 
 NEXUS addresses these requirements through a connected data and analytics workflow.
 
-## 03. Platform Architecture
+##  Platform Architecture
 
 The platform follows a layered workflow, separating raw data generation, preparation, storage, analysis, modelling and presentation.
 
@@ -82,7 +82,7 @@ The platform follows a layered workflow, separating raw data generation, prepara
 - Keep model training, prediction and evaluation in separate scripts.
 - Validate important data integrity rules through automated tests.
 
-## 04. Dataset Overview
+##  Dataset Overview
 
 The project uses a synthetic subscription-business dataset designed to represent customers, subscription activity, plans and payment transactions.
 
@@ -122,7 +122,7 @@ The source payment data contained one duplicate transaction, which was removed d
 
 <img src="screenshots/01_data_engineering/03_sqlite_warehouse_architecture.png" width="100%" alt="SQLite warehouse architecture">
 
-## 05. SQL Business Intelligence
+##  SQL Business Intelligence
 
 SQL is used to turn the warehouse data into business-level reporting outputs.
 
@@ -178,7 +178,7 @@ Enterprise contributes the largest share of revenue despite having fewer subscri
 
 <img src="screenshots/03_sql_analytics/03_revenue_by_country.png" width="100%" alt="Revenue by country">
 
-## 06. Customer Churn Modelling
+## Customer Churn Modelling
 
 The data science component investigates whether customer and payment-history variables can help distinguish customers who are labelled as churned from those who are not.
 
@@ -249,7 +249,7 @@ The prediction pipeline produces a churn probability and a risk category for eac
 
 These categories are analytical estimates, not confirmed customer decisions or actual future churn events.
 
-## 07. Data Quality & Testing
+##  Data Quality & Testing
 
 Data integrity is important because unreliable source records can undermine both business reporting and model results.
 
@@ -270,7 +270,7 @@ The project includes automated tests covering:
 
 <img src="screenshots/04_data_quality/01_data_quality_tests.png" width="100%" alt="NEXUS automated data quality test results">
 
-## 08. Technology Stack
+## Technology Stack
 
 | Area | Technologies |
 |---|---|
@@ -285,56 +285,9 @@ The project includes automated tests covering:
 | Testing | Pytest |
 | Development | VS Code, Git |
 
-## 09. Repository Structure
 
-```text
-NEXUS/
-â”‚
-â”œâ”€â”€ analytics/
-â”‚   â”œâ”€â”€ business_analysis.sql
-â”‚   â”œâ”€â”€ customer_analysis.py
-â”‚   â”œâ”€â”€ run_analysis.py
-â”‚   â”œâ”€â”€ visualize_data_engineering.py
-â”‚   â”œâ”€â”€ visualize_results.py
-â”‚   â””â”€â”€ results/
-â”‚
-â”œâ”€â”€ dashboards/
-â”‚   â””â”€â”€ app.py
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/
-â”‚   â”œâ”€â”€ processed/
-â”‚   â””â”€â”€ warehouse/
-â”‚
-â”œâ”€â”€ data_science/
-â”‚   â”œâ”€â”€ prepare_features.py
-â”‚   â”œâ”€â”€ train_model.py
-â”‚   â”œâ”€â”€ predict_churn.py
-â”‚   â”œâ”€â”€ evaluate_model.py
-â”‚   â”œâ”€â”€ visualize_churn.py
-â”‚   â””â”€â”€ models/
-â”‚
-â”œâ”€â”€ pipelines/
-â”‚   â”œâ”€â”€ generate_data.py
-â”‚   â”œâ”€â”€ inspect_data.py
-â”‚   â”œâ”€â”€ clean_data.py
-â”‚   â””â”€â”€ load_warehouse.py
-â”‚
-â”œâ”€â”€ screenshots/
-â”‚   â”œâ”€â”€ 01_data_engineering/
-â”‚   â”œâ”€â”€ 02_data_science/
-â”‚   â”œâ”€â”€ 03_sql_analytics/
-â”‚   â”œâ”€â”€ 04_data_quality/
-â”‚   â””â”€â”€ 05_dashboard/
-â”‚
-â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ test_data_quality.py
-â”‚
-â”œâ”€â”€ requirements.txt
-â””â”€â”€ README.md
-```
 
-## 10. Running the Project
+ Running the Project
 
 ### Environment setup
 
@@ -397,7 +350,7 @@ python -m streamlit run dashboards/app.py
 python -m pytest tests -v
 ```
 
-## 11. Limitations & Future Development
+ Limitations & Future Development
 
 NEXUS is a portfolio analytics project built around synthetic data. Its purpose is to demonstrate technical implementation and analytical reasoning, not to claim production deployment or validated commercial forecasting.
 
@@ -411,7 +364,7 @@ Potential future development includes:
 - Expanding dashboard filtering and drill-down capabilities.
 - Deploying the dashboard to a hosted environment.
 
-## 12. Project Outcome
+ Project Outcome
 
 NEXUS brings together several disciplines that are often demonstrated separately:
 
