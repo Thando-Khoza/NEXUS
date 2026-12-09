@@ -292,7 +292,7 @@ The project includes automated tests covering:
 ### Environment setup
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Thando-Khoza/NEXUS.git
 cd NEXUS
 
 python -m venv .venv
